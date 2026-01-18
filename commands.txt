@@ -1,0 +1,141 @@
+
+1. Creating and Renaming Files/Directories
+
+Command:
+mkdir test_dir
+
+Explanation:
+This command creates a new directory named test_dir.
+
+
+Command:
+touch test_dir/example.txt
+
+Explanation:
+This command creates an empty file named example.txt inside the test_dir directory.
+
+
+Command:
+mv example.txt renamed_example.txt
+
+Explanation:
+This command renames the file example.txt to renamed_example.txt.
+The command was executed while inside the test_dir directory.
+
+
+2. Viewing File Contents
+
+Command:
+cat /etc/passwd
+
+Explanation:
+This command displays the complete contents of the /etc/passwd file, which stores user account information.
+
+
+
+Command:
+head -n 5 /etc/passwd
+
+Explanation:
+This command displays only the first 5 lines of the /etc/passwd file.
+
+
+
+Command:
+tail -n 5 /etc/passwd
+
+Explanation:
+This command displays only the last 5 lines of the /etc/passwd file.
+
+
+
+3. Searching for Patterns
+
+Command:
+grep "root" /etc/passwd
+
+Explanation:
+This command searches for and displays all lines containing the word "root" in the /etc/passwd file.
+
+
+
+4. Zipping and Unzipping Files
+
+Command:
+apt install zip -y
+
+Explanation:
+The zip utility was not available by default in the minimal Linux system, so it was installed using this command.
+
+
+Command:
+zip -r test_dir.zip test_dir
+
+Explanation:
+This command compresses the test_dir directory into a zip file named test_dir.zip.
+
+
+
+Command:
+mkdir unzipped_dir
+unzip test_dir.zip -d unzipped_dir
+
+Explanation:
+These commands create a new directory named unzipped_dir and extract the contents of test_dir.zip into it.
+
+
+
+5. Downloading Files
+
+Command:
+apt install wget -y
+
+Explanation:
+The wget utility was installed to allow downloading files from the internet.
+
+
+Command:
+wget https://tourism.gov.in/sites/default/files/2019-04/dummy-pdf_2.pdf
+
+Explanation:
+This command downloads a PDF file from a public government website.
+
+
+
+6. Changing File Permissions
+
+Command:
+touch secure.txt
+
+Explanation:
+This command creates a file named secure.txt.
+
+
+Command:
+chmod 444 secure.txt
+
+Explanation:
+This command sets read-only permissions for the owner, group, and others.
+
+
+
+7. Working with Environment Variables
+
+Command:
+export MY_VAR="Hello, Linux!"
+
+Explanation:
+This command sets an environment variable named MY_VAR with the value "Hello, Linux!".
+
+Command:
+echo $MY_VAR
+
+Explanation:
+This command displays the value of the environment variable MY_VAR.
+
+
+
+Conclusion:
+All required Linux commands were executed successfully, demonstrating basic file operations, file viewing, searching, compression, downloading, permission handling, and environment variable usage.
+
+
